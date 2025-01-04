@@ -27,5 +27,56 @@
    ![pr](https://github.com/user-attachments/assets/1701ba15-8473-4d03-bc44-655e9854cbb5)
 
 8. **PR**  
-   Write `doc:xxxxxxxxxxxxxxxx`, which indicates that this is an update to the documentation. Then click on "PR" (Pull Request), and wait for the repository administrator to review it.  
+   Write `doc:xxxxxxxxxxxxxxxx`, which indicates that this is an update to the documentation. Then click on *PR* (Pull Request), and wait for the repository administrator to review it.  
    ![pr2](https://github.com/user-attachments/assets/5d964ddc-4da2-4ef8-a3ea-92eeefd85e5b)
+
+# Translate/Edit and Submit the Plugin Translation File (.pot):
+The "fork" and "pr" sections, please refer to the above.
+
+If you find a `.pot` file in the `I18n` folder of a plugin but don't see the corresponding language's `.po` file, you can translate it.  
+Download the file and there are two ways to translate it:  
+![一个没翻译的pot文件](https://github.com/user-attachments/assets/63256c96-995e-4bf1-9f6f-1a81a828b8d9)
+
+1. **Open it using [Poedit](https://poedit.net/)**.  
+   Click below to select the language you want to translate.  
+   ![准备翻译](https://github.com/user-attachments/assets/03393800-fcd1-4c4a-92d0-a648e87093b6)  
+   Translate line by line.  
+   ![逐行翻译](https://github.com/user-attachments/assets/5da97466-8e1e-42fa-b8cd-da59ddf264c6)  
+   After saving, you'll get a `.po` translation file.  
+   ![得到 po](https://github.com/user-attachments/assets/783aecc8-d174-42c5-89de-fb1c94a0ba1b)
+
+2. **Alternatively, you can edit the file directly as a text file.**  
+   ![记事本打开pot](https://github.com/user-attachments/assets/86f780af-04af-41d4-9296-6425d308851c)  
+   Fill in the translation within `msgstr`.  
+   ![文本翻译](https://github.com/user-attachments/assets/7a40d017-7b9d-42df-9adb-db8b9048c5c7)  
+   After completing, rename the `.pot` file to a `.po` file.
+
+3. **If it's a translation fix**, download the existing `.po` file from the repository, and follow the same process as steps 1 and 2.  
+   You can also edit it directly on GitHub.
+
+4. **The most important step:** Rename the resulting `.po` file according to the examples below.  
+   Note that it should be `en-US`, not `en_US`.
+
+   | Language       | File Name Example |  
+   |----------------|-------------------|  
+   | Deutsch        | `de-DE`           |  
+   | English (PT)   | `en-PT`           |  
+   | Español        | `es-ES`           |  
+   | Français (FR)  | `fr-FR`           |  
+   | Français (QC)  | `fr-QC`           |  
+   | Bahasa Indonesia | `id-ID`         |  
+   | Italiano       | `it-IT`           |  
+   | 日本語          | `ja-JP`          |  
+   | Polski         | `pl-PL`           |  
+   | Português (BR) | `pt-BR`           |  
+   | Português (PT) | `pt-PT`           |  
+   | Русский (RU)   | `ru-RU`           |  
+   | Русский (UA)   | `ru-UA`           |  
+   | Tokipona       | `tok`             |  
+   | Türkçe         | `tr-TR`           |  
+   | 中文            | `zh-CN`          |  
+   | English (US)   | `en-US`           |  
+
+5. **Upload and Submit**  
+   Then click here to upload it, and once completed, submit a PR.  
+   ![image](https://github.com/user-attachments/assets/428435f4-a866-402a-a4ae-f1afde819470)
