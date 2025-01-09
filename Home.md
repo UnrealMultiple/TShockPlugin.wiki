@@ -1,3 +1,2 @@
-Welcome to the TShockPlugin Wiki You can find answers to some questions here
-such as: how to submit plugins and how to translate plugins.
-Please raise any questions or suggestions in the issues or discussions.
+Welcome to the TShockPlugin Wiki You can find answers to some questions here such as: how to submit plugins 和 how to translate plugins. Please raise any questions or suggestions in the issues or discussions.
+欢迎来到 TShockPlugin Wiki，您在这里可以找到一些问题的答案，例如：如何提交插件以及如何翻译插件。请在问题或讨论中提出任何疑问或建议。
