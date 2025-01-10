@@ -52,7 +52,7 @@
 
 2. Add a `manifest.json` file. Here’s an example:
 
-   ```json
+```json
 {
   "README.en-US": {
     "Description": "World Reversal and Placing Mines Anywhere"
@@ -64,7 +64,7 @@
     "Description": "世界反转和全图放置地雷插件"
   }
 }
-   ```
+```
 ![image](https://github.com/user-attachments/assets/0aa7d01c-c940-40fc-b0e3-59869a5ab1dc)
    - **Minimum requirement**: Include both Chinese and English descriptions.
 
