@@ -94,6 +94,12 @@
 4. Push or synchronize your changes to your forked repository.
 ![image](https://github.com/user-attachments/assets/859084ea-92f9-4577-ba73-8f128ada7cf3)
 
-## Step 9: Create a Pull Request (PR)
-- Go to GitHub and create a pull request from your forked repository.
+## Step 9: Go back to the homepage
+   You'll find that you have additional content compared to the source repository.  
+   ![Go back](https://github.com/user-attachments/assets/8e0556df-5f64-457d-8ea2-21239243435a)  
+   ![pr](https://github.com/user-attachments/assets/1701ba15-8473-4d03-bc44-655e9854cbb5)
+
+## Step 10: PR
+   Write `doc:xxxxxxxxxxxxxxxx`, which indicates that this is an update to the documentation. Then click on *PR* (Pull Request), and wait for the repository administrator to review it.  
+   ![pr2](https://github.com/user-attachments/assets/5d964ddc-4da2-4ef8-a3ea-92eeefd85e5b)
 
