@@ -121,7 +121,7 @@
 
 ## Step 10: PR Submission Guide
 1. PR Type Reference Table
-| **Title**            | **Applicable Labels**                         | **Description**               |
+| Title            | Applicable Labels                         | Description               |
 |-----------------------|-----------------------------------------------|--------------------------------|
 | ` 🚀 Plugin/Feature`| `Feat`, `Add`, `feature`, `feat`, `add`       | For adding new plugins or features. |
 | ` 🐛 Bug Fix`       | `fix`, `Fix`, `修复`                          | For fixing bugs.              |
