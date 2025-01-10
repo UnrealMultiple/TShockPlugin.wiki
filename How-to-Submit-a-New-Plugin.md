@@ -121,13 +121,13 @@
 
 ## Step 10: PR Submission Guide
 1. PR Type Reference Table
-| Title            | Applicable Labels                         | Description               |
-|-----------------------|-----------------------------------------------|--------------------------------|
-| ` 🚀 Plugin/Feature`| `Feat`, `Add`, `feature`, `feat`, `add`       | For adding new plugins or features. |
-| ` 🐛 Bug Fix`       | `fix`, `Fix`, `修复`                          | For fixing bugs.              |
-| ` 📝 Documentation`| `README`, `文档`                              | For documentation updates.    |
-| ` 🧪 Update`        | `update`, `Update`, `更新`                    | For general updates.          |
-| ` 🧰 Workflow`      | `Workflow`, `Action`, `工作流`                | For workflow-related updates. |
+| Title               | Applicable Labels                          | Description                         |
+|---------------------|--------------------------------------------|-------------------------------------|
+| Plugin/Feature      | Feat, Add, feature, feat, add              | For adding new plugins or features. |
+| Bug Fix             | fix, Fix, 修复                              | For fixing bugs.                    |
+| Documentation       | README, 文档                               | For documentation updates.          |
+| Update              | update, Update, 更新                        | For general updates.                |
+| Workflow            | Workflow, Action, 工作流                    | For workflow-related updates.       |
 2. Example Usage
 - If you are submitting a documentation update, use the title `## 📝 Documentation` and select a corresponding label, such as `README` or `文档`.
 - Refer to the table above to choose the correct title and label based on your submission type.
