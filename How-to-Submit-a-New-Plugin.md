@@ -119,7 +119,19 @@
    ![Go back](https://github.com/user-attachments/assets/8e0556df-5f64-457d-8ea2-21239243435a)  
    ![pr](https://github.com/user-attachments/assets/1701ba15-8473-4d03-bc44-655e9854cbb5)
 
-## Step 10: PR
-   Write `doc:xxxxxxxxxxxxxxxx`, which indicates that this is an update to the documentation. Then click on *PR* (Pull Request), and wait for the repository administrator to review it.  
-   ![pr2](https://github.com/user-attachments/assets/5d964ddc-4da2-4ef8-a3ea-92eeefd85e5b)
+## Step 10: PR Submission Guide
+1. PR Type Reference Table
+| **Title**            | **Applicable Labels**                         | **Description**               |
+|-----------------------|-----------------------------------------------|--------------------------------|
+| `## 🚀 Plugin/Feature`| `Feat`, `Add`, `feature`, `feat`, `add`       | For adding new plugins or features. |
+| `## 🐛 Bug Fix`       | `fix`, `Fix`, `修复`                          | For fixing bugs.              |
+| `## 📝 Documentation`| `README`, `文档`                              | For documentation updates.    |
+| `## 🧪 Update`        | `update`, `Update`, `更新`                    | For general updates.          |
+| `## 🧰 Workflow`      | `Workflow`, `Action`, `工作流`                | For workflow-related updates. |
+2. Example Usage
+- If you are submitting a documentation update, use the title `## 📝 Documentation` and select a corresponding label, such as `README` or `文档`.
+- Refer to the table above to choose the correct title and label based on your submission type.
+![image](https://github.com/user-attachments/assets/facf13ec-5537-455b-86d2-4a33607611a4)
+
+
 
