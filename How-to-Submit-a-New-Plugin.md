@@ -47,6 +47,26 @@
    - For Chinese content, name it `README.md`.
    - For English, name it `README.en-US.md`.
    - For Spanish, name it `README.es-ES.md`.
+   Note that it should be `en-US`, not `en_US`.
+
+   | Language       | File Name Example |  
+   |----------------|-------------------|  
+   | Deutsch        | `de-DE`           |  
+   | English (PT)   | `en-PT`           |  
+   | Español        | `es-ES`           |  
+   | Français (FR)  | `fr-FR`           |  
+   | Français (QC)  | `fr-QC`           |  
+   | Bahasa Indonesia | `id-ID`         |  
+   | Italiano       | `it-IT`           |  
+   | 日本語          | `ja-JP`          |  
+   | Polski         | `pl-PL`           |  
+   | Português (BR) | `pt-BR`           |  
+   | Português (PT) | `pt-PT`           |  
+   | Русский (RU)   | `ru-RU`           |  
+   | Русский (UA)   | `ru-UA`           |  
+   | Tokipona       | `tok`             |  
+   | Türkçe         | `tr-TR`           |   
+   | English (US)   | `en-US`           |  
    - Ensure the formatting follows existing examples for consistency.
 ![image](https://github.com/user-attachments/assets/2a85196b-2fd8-4123-8f24-44080505d6a2)
 
