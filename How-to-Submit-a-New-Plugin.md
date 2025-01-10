@@ -129,7 +129,7 @@
 | Update              | update, Update, 更新                        | For general updates.                |
 | Workflow            | Workflow, Action, 工作流                    | For workflow-related updates.       |
 2. Example Usage
-- If you are submitting a documentation update, use the title `## 📝 Documentation` and select a corresponding label, such as `README` or `文档`.
+- If you are submitting a documentation update, use the title `README` and select a corresponding label, such as `README` or `文档`.
 - Refer to the table above to choose the correct title and label based on your submission type.
 ![image](https://github.com/user-attachments/assets/facf13ec-5537-455b-86d2-4a33607611a4)
 
