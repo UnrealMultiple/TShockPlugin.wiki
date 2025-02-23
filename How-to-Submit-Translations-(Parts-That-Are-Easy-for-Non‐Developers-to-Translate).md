@@ -31,6 +31,7 @@
    ![pr2](https://github.com/user-attachments/assets/5d964ddc-4da2-4ef8-a3ea-92eeefd85e5b)
 
 # Translate/Edit and Submit the Plugin Translation File (.pot):
+You can directly use [crowdin](https://crowdin.com/project/tshock-chinese-plugin) for translation! With CrowdIn, you don't need to go through the steps below
 The "fork" and "pr" sections, please refer to the above.
 
 If you find a `.pot` file in the `I18n` folder of a plugin but don't see the corresponding language's `.po` file, you can translate it.  
