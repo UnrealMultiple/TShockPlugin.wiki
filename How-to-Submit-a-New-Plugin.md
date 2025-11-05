@@ -22,6 +22,7 @@
 
 ## Step 4: Add the Plugin to the Solution
 1. In Visual Studio, right-click the solution and select **Add > Existing Project**.
+![image](https://github.com/user-attachments/assets/80318c51-e86b-4788-8b4a-bf321276f2e0")
 ![image](https://github.com/user-attachments/assets/2a99326b-07b6-4f7c-95a7-a2216f1ed41b)
 2. Select the `.csproj` file in your plugin folder and click **Open**.
 ![image](https://github.com/user-attachments/assets/ac50e509-b875-4856-9988-0084822a5d7c)
